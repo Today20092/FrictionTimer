@@ -1,7 +1,7 @@
 const { chromium } = require('C:/Users/User/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright');
 const assert = require('node:assert/strict');
 (async () => {
-  const browser = await chromium.launch({headless:true,channel:'msedge'});
+  const browser = await chromium.launch({headless:true});
   const page = await browser.newPage({viewport:{width:390,height:844}});
   const errors=[];
   page.on('pageerror', error=>errors.push(error.message));
