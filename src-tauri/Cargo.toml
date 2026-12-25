@@ -33,3 +33,5 @@ lto = true
 opt-level = 3
 panic = "abort"
 strip = true
+# Keeps the build machine's folders, such as the user name, out of the shipped file.
+trim-paths = "object"
